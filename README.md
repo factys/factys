@@ -10,7 +10,7 @@ enfp 927 w8 sp/sx
 >  ![](https://komarev.com/ghpvc/?username=iandshark&color=green&style=plastic&label=(*´□`)<)
 >
 > 
-> [rentry](https://rentry.co/skatepark)
+> [rentry](https://rentry.co/meowskulls)
 > 
 > wip
 
