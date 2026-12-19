@@ -2,7 +2,7 @@
 
 <img width="300" alt="image" src="https://pbs.twimg.com/media/HS2vrcnXQAA7cuo?format=jpg&name=large" />
 
-enfp 649 w8 sp/sx
+ 649 w8 sp/sx
 
 
 > boioioinging © twt
